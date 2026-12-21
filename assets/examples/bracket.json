@@ -1,0 +1,20 @@
+{
+  "name": "L bracket",
+  "units": "mm",
+  "layers": [
+    {"name": "OUTLINE", "color": 7, "linetype": "CONTINUOUS", "lineweight": 0.35},
+    {"name": "HIDDEN", "color": 8, "linetype": "HIDDEN", "lineweight": 0.18},
+    {"name": "DIM", "color": 5, "linetype": "CONTINUOUS", "lineweight": 0.18}
+  ],
+  "shapes": [
+    {"type": "polyline", "layer": "OUTLINE", "points": [[0, 0], [80, 0], [80, 10], [10, 10], [10, 70], [0, 70]], "closed": true},
+    {"type": "circle", "layer": "OUTLINE", "cx": 60, "cy": 5, "r": 4},
+    {"type": "circle", "layer": "OUTLINE", "cx": 5, "cy": 50, "r": 4},
+    {"type": "line", "layer": "HIDDEN", "x1": 0, "y1": 10, "x2": 10, "y2": 10}
+  ],
+  "dimensions": [
+    {"type": "linear", "layer": "DIM", "p1": [0, 0], "p2": [80, 0], "base": [40, -12]},
+    {"type": "linear", "layer": "DIM", "p1": [0, 0], "p2": [0, 70], "base": [-12, 35], "angle": 90},
+    {"type": "radius", "layer": "DIM", "center": [60, 5], "radius": 4, "angle": 45}
+  ]
+}
